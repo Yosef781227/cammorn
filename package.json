@@ -1,0 +1,29 @@
+{
+  "name": "my-cameron",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev:server": "node init && ts-node ./src/index.ts",
+    "dev:worker": "node init && ts-node ./src/index-worker.ts",
+    "dev": "node init && concurrently npm:dev:*",
+    "build": "node init && tsc",
+    "start:server": "node init && node ./dist/index.js",
+    "start:worker": "node init && node ./dist/index-worker.js",
+    "start": "node init && concurrently npm:start:*"
+  },
+  "dependencies": {
+    "@vendure/admin-ui-plugin": "3.3.7",
+    "@vendure/asset-server-plugin": "3.3.7",
+    "@vendure/core": "3.3.7",
+    "@vendure/email-plugin": "3.3.7",
+    "@vendure/graphiql-plugin": "3.3.7",
+    "dotenv": "17.2.0",
+    "node-fetch": "^3.3.2",
+    "pg": "8.16.3"
+  },
+  "devDependencies": {
+    "@vendure/cli": "3.3.7",
+    "concurrently": "9.2.0",
+    "typescript": "5.8.2"
+  }
+}
